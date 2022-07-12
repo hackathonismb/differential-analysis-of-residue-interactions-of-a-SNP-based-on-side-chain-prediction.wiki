@@ -6,7 +6,7 @@ Right now, the main tasks are:
 
 
 1. Choose a molecular simulation program to implement a RESTful API for iCn3D to interface with.
-2. Design a protocol for backbone minimization and implicit solvent MD simulation.
+2. Design a protocol for energy minimization/MD simulation.
 3. Implement and validate the protocol.
 
 
