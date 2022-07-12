@@ -10,6 +10,7 @@ Current goals:
     - Immediate TODO: 
         1. processing for removing water and hetatms (separate script)
         2. report closest distance to the mutation, csv output
+        3. Parse the mutation chain and residue information from the file itself
 - (3) The current plan is to use a 2-step process where a user can retrieve either result:
     1. Backbone energy minimization
     2. MD simulation
