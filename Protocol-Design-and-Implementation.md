@@ -7,9 +7,12 @@ We are currently designing the protocol with GROMACS in mind. The overall workfl
 Current goals:
 
 - (2) We have a script to check for hetatms (non-standard residues) and return 1 or 0 if they are within a residue. This file can be modified depending on how we want it to interface with iCn3D. 
-    - We need to determine what other pre-processing of the file is required. For example, removing water molecules.
-    - Does this script need any additional features? For example reporting the closest hetatm or how the warning message should be implemented (sent to stderr or just printed). 
-- (3) The current plan is to use a simulation without any solvent due to the running time constraints of a web application. 
+    - Immediate TODO: 
+        1. processing for removing water and hetatms (separate script)
+        2. report closest distance to the mutation, csv output
+- (3) The current plan is to use a 2-step process where a user can retrieve either result:
+    1. Backbone energy minimization
+    2. MD simulation
 - (3) We plan on implementing gmx_MMPBSA as part of the pipeline, which performs end-state energy calculations. 
 
 
