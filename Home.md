@@ -1,13 +1,12 @@
 Welcome to the Local Force Field Adjustment of Structure Mutations in iCn3d wiki!
 
-This wiki documents. the current progress for each goal. What was tried, who is working on it, etc. 
+This wiki documents the current progress and tasks being worked on. 
 
 Right now, the main tasks are:
 
-
-1. Choose a molecular simulation program to implement a RESTful API for iCn3D to interface with.
-2. Design a protocol for energy minimization/MD simulation.
-3. Implement and validate the protocol.
+1. Choose the MD simulation program (done)
+2. Protocol Design and Implementation (in progress)
+3. Protocol Validation and Vignette (in progress)
 
 
 
