@@ -1,12 +1,4 @@
 Welcome to the Local Force Field Adjustment of Structure Mutations in iCn3d wiki!
 
-This wiki documents the current progress and tasks being worked on. 
-
-Right now, the main tasks are:
-
-1. Choose the MD simulation program (done)
-2. Protocol Design and Implementation (in progress)
-3. Protocol Validation and Vignette (in progress)
-
-
+This wiki documents the analysis work for the project. Each page includes a workflow to perform a given analysis that is will be used for a write-up. 
 
